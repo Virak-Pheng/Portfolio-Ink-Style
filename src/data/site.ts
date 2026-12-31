@@ -1,7 +1,7 @@
 import type { Localized } from "@/i18n/config";
 
 export const site = {
-  name: "Virak ",
+  name: "Virak Pheng",
   initials: "VP",
   roles: {
     en: ["Web Developer", "Mobile Application Developer", "UI/UX Designer"],
