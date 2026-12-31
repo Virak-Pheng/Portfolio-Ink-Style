@@ -3,7 +3,7 @@ import type { SkillGroup } from "@/types/content";
 export const skills: SkillGroup[] = [
   {
     id: "frontend",
-    title: { en: "Frontend", km: "Frontend" },
+    title: { en: "Frontend", km: "ផ្នែកខាងមុខ" },
     items: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js"],
   },
   { id: "mobile", title: { en: "Mobile", km: "ទូរស័ព្ទ" }, items: ["React Native", "Expo"] },
